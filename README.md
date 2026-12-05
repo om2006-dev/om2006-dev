@@ -9,7 +9,6 @@
 - 💻 Solid with **Java, Spring Boot, MySQL/PostgreSQL, and Postman** for backend & API work
 - 🌱 Sharpening skills in **DBMS, Algorithms, and Data Structures**
 - 🏆 Won my first ideathon — **Spark Verse+** (MIT Mysore) with team AdaptX
-- ⚡ Fun fact: gym 5 days a week, football on the side
 
 ---
 
