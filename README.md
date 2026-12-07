@@ -8,7 +8,7 @@
 - 🔭 Currently studying **AI/ML** at The National Institute of Engineering, Mysore
 - 💻 Solid with **Java, Spring Boot, MySQL/PostgreSQL, and Postman** for backend & API work
 - 🌱 Sharpening skills in **DBMS, Algorithms, and Data Structures**
-- 🏆 Won my first ideathon — **Spark Verse+** (MIT Mysore) with team AdaptX
+- 🏆 Won my first ideathon — **Spark Verse+** (MIT Mysore) with team Adaptx
 
 ---
 
